@@ -245,3 +245,22 @@ alterei  coisas na vps
 git add. | git commit -m"" |git push origin main 
 depois 
 git pull no computador (em outro terminal)
+
+<?php
+
+use illuminate\support\facadas\DB;
+
+// CRUD para  lidar com os registros da tabela 
+
+$produto0 = DB::select("SELECT * FORM produtos WHERE preco > 100")
+$produto1 = DB::selectOne("SELECT * FROM produtos WHERE id = ? AND nome = ?,[$id,$nome]");
+$produto2 = DB::insert("INSERT INFO produtos (id, nome, preco) VALUE (?, ?, ?,)",[$id, $nome, $preco]);
+$produto3 = DB::update("UPDATE");
+$produto4 = DB::delete("DELETE");
+
+//statement para lidar  com a TABELA
+$geral = DB::statement("ALTER TABLE | CREAT TABLE | DROP TABLE");
+
+
+//esse comando serve para criar uma tabela de produtos (usar na vps)
+php artisan make:migration create_produtos_table
