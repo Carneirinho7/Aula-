@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('produtos', function (Blueprint $table) {
             $table->id();
-            $table->timestamps('nome', 100);->nullable();
+            $table->timestamps('nome', 100)->nullable();
             $table->decimal('preco', 10, 2);
-            $table->interger('quantidade')->default(10);
+            $table->integer('quantidade')->default(10);
             $table->timestamps();
         });
     }
